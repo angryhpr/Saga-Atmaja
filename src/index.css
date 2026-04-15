@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import "tailwindcss";
 
 @theme {
@@ -23,10 +24,20 @@
 
 :root {
   color-scheme: dark;
+=======
+﻿@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+>>>>>>> f7e6dd80e258e8a98395660e2a91f25b00a4ab9a
   scroll-behavior: smooth;
 }
 
 body {
+<<<<<<< HEAD
   background-color: #030712;
   color: #94a3b8; /* slate-400 */
   margin: 0;
@@ -81,4 +92,7 @@ h1, h2, h3, h4 {
 .section-padding {
   padding-top: 5rem;
   padding-bottom: 5rem;
+=======
+  font-family: 'Poppins', sans-serif;
+>>>>>>> f7e6dd80e258e8a98395660e2a91f25b00a4ab9a
 }
