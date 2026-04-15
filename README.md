@@ -1,27 +1,17 @@
-# Profile Perusahaan
+# React + Vite
 
-Website profil perusahaan yang dibuat dengan React.js dan Tailwind CSS.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Fitur
+Currently, two official plugins are available:
 
-- Halaman Home
-- Tim Kepemimpinan
-- Layanan
-- Proyek
-- Kontak
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Teknologi
+## React Compiler
 
-- React.js
-- Tailwind CSS
-- Vite
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Instalasi
+## Expanding the ESLint configuration
 
-1. Clone repository ini
-2. Jalankan `npm install` untuk menginstall dependencies
-3. Jalankan `npm run dev` untuk menjalankan development server
-
-## Build
-
-Jalankan `npm run build` untuk build production
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Portofolio-Anggara
