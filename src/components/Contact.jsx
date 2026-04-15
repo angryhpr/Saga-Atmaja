@@ -11,7 +11,7 @@ function Contact() {
 
   const [loading, setLoading] = useState(false);
 
-  // handle input
+
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -19,7 +19,7 @@ function Contact() {
     });
   };
 
-  // submit
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
@@ -35,13 +35,12 @@ function Contact() {
 
       alert("Pesan berhasil dikirim!");
 
-      // buka WhatsApp
       window.open(
         `https://wa.me/6281234567890?text=Halo, saya ${formData.name}%0AEmail: ${formData.email}%0ANo HP: ${formData.phone}%0APesan: ${formData.message}`,
         "_blank"
       );
 
-      // reset form
+    
       setFormData({
         name: "",
         email: "",
